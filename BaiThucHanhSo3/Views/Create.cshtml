@@ -1,0 +1,16 @@
+@model YourProject.Models.Student
+
+<form method="post">
+    <label>Mã SV:</label>
+    <input type="text" name="StudentCode" /><br />
+
+    <label>Họ tên:</label>
+    <input type="text" name="FullName" /><br />
+
+    <button type="submit">Gửi</button>
+</form>
+
+@if (ViewBag.Message != null)
+{
+    <h3>@ViewBag.Message</h3>
+}
